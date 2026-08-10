@@ -1,4 +1,4 @@
--- Individual Auto Purchase with Timer (English) + Minimize + Large UI + Fixed Scrolling
+-- Individual Auto Purchase with Timer (English) + Minimize + Large UI + Fixed Scrolling + Mobile Support
 
 local player = game.Players.LocalPlayer
 
@@ -79,7 +79,7 @@ closeBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
 closeBtn.Font = Enum.Font.GothamBold
 closeBtn.TextSize = 24
 closeBtn.Parent = frame
-closeBtn.MouseButton1Click:Connect(function()
+closeBtn.Activated:Connect(function()
     screenGui:Destroy()
 end)
 
@@ -91,7 +91,7 @@ content.Position = UDim2.new(0, 0, 0.08, 0)
 content.BackgroundTransparency = 1
 content.Parent = frame
 
-minimizeBtn.MouseButton1Click:Connect(function()
+minimizeBtn.Activated:Connect(function()
     minimized = not minimized
     content.Visible = not minimized
     if minimized then
@@ -241,8 +241,8 @@ for i, item in ipairs(items) do
         countLabel = countLabel,
     }
     
-    -- Toggle
-    toggleBtn.MouseButton1Click:Connect(function()
+    -- Toggle (mobile compatible)
+    toggleBtn.Activated:Connect(function()
         itemStates[i].enabled = not itemStates[i].enabled
         toggleBtn.Text = itemStates[i].enabled and "ON" or "off"
         toggleBtn.BackgroundColor3 = itemStates[i].enabled and Color3.fromRGB(0, 200, 0) or Color3.fromRGB(200, 50, 50)
