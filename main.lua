@@ -2,7 +2,7 @@
 
 local player = game.Players.LocalPlayer
 
--- Item list
+-- Item list (Genie Crate moved to top of Genie Shop)
 local items = {
     -- Black Market
     {remote = "PurchaseBlackMarketItemFunction", name = "Black Market Coins", args = {"Black Market Coins"}},
@@ -14,7 +14,8 @@ local items = {
     {remote = "PurchaseBlackMarketItemFunction", name = "Mega Boss Potion", args = {"Mega Boss Potion"}},
     {remote = "PurchaseBlackMarketItemFunction", name = "Loaded Dice", args = {"Loaded Dice"}},
     {remote = "PurchaseBlackMarketItemFunction", name = "Variant Serum", args = {"Variant Serum"}},
-    -- Genie Shop
+    -- Genie Shop (Genie Crate moved to top)
+    {remote = "GenieShopPurchaseFunction", name = "Genie Crate", args = {"Genie Crate"}},
     {remote = "GenieShopPurchaseFunction", name = "Cleansing Potion", args = {"Cleansing Potion"}},
     {remote = "GenieShopPurchaseFunction", name = "One More Day", args = {"One More Day"}},
     {remote = "GenieShopPurchaseFunction", name = "Golden Acorn", args = {"Golden Acorn"}},
